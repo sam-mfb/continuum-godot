@@ -9,7 +9,7 @@ public partial class PhysicsComponent : Node
 	
 	public Vector2 Velocity = Vector2.Zero;
 	
-public Vector2 CalculateNewPosition(Vector2 currentPos, Vector2 thrustVector, double delta)
+	public Vector2 CalculateNewPosition(Vector2 currentPos, Vector2 thrustVector, double delta)
 	{
 		// 1. Apply thrust
 		Velocity += thrustVector * (float)delta;

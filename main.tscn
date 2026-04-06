@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c7g1oe62j3xjr"]
 
-[ext_resource type="PackedScene" uid="uid://brcqrjd8rl2r0" path="res://ship.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://brcqrjd8rl2r0" path="res://ship/ship.tscn" id="1_ig7tw"]
 
 [node name="Main" type="Node2D" unique_id=506385866]
 
