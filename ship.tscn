@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://brcqrjd8rl2r0"]
+
+[ext_resource type="Script" uid="uid://bwn847wg1ndua" path="res://Ship.cs" id="1_4cq66"]
+[ext_resource type="Script" uid="uid://borygp0e8xmuo" path="res://PhysicsComponent.cs" id="1_l3rv8"]
+[ext_resource type="Texture2D" uid="uid://d2flkyc1awsot" path="res://ship-00.png" id="2_v4325"]
+
+[node name="Ship" type="Node2D" unique_id=1016929665]
+script = ExtResource("1_4cq66")
+
+[node name="PhysicsComponent" type="Node" parent="." unique_id=1379510603]
+script = ExtResource("1_l3rv8")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1456379749]
+texture = ExtResource("2_v4325")
